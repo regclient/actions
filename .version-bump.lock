@@ -1,11 +1,11 @@
-{"name":"gha-cosign-version","key":"https://github.com/sigstore/cosign.git","version":"v3.1.6"}
+{"name":"gha-cosign-version","key":"https://github.com/sigstore/cosign.git","version":"v3.1.7"}
 {"name":"gha-golang-release","key":"golang-latest","version":"1.27"}
 {"name":"gha-uses-commit","key":"https://github.com/actions/checkout.git:v7.0.1","version":"3d3c42e5aac5ba805825da76410c181273ba90b1"}
 {"name":"gha-uses-commit","key":"https://github.com/actions/setup-go.git:v7.1.0","version":"d8cbb8045d7f43706b9177cceb36c1f91a6644d5"}
 {"name":"gha-uses-commit","key":"https://github.com/sigstore/cosign-installer.git:v4.1.4","version":"881c63bd87e38389154debd8331404ce7ca8a3ab"}
-{"name":"gha-uses-commit","key":"https://github.com/softprops/action-gh-release.git:v3.0.5","version":"88b783939ccdbabad21b9a37510aed7fad5f2e60"}
+{"name":"gha-uses-commit","key":"https://github.com/softprops/action-gh-release.git:v3.1.1","version":"4b16ca36ffa01f3b44351ceb81325d21f48602d5"}
 {"name":"gha-uses-semver","key":"https://github.com/actions/checkout.git","version":"v7.0.1"}
 {"name":"gha-uses-semver","key":"https://github.com/actions/setup-go.git","version":"v7.1.0"}
 {"name":"gha-uses-semver","key":"https://github.com/sigstore/cosign-installer.git","version":"v4.1.4"}
-{"name":"gha-uses-semver","key":"https://github.com/softprops/action-gh-release.git","version":"v3.0.5"}
-{"name":"makefile-markdown-lint","key":"docker.io/davidanson/markdownlint-cli2","version":"v0.24.2"}
+{"name":"gha-uses-semver","key":"https://github.com/softprops/action-gh-release.git","version":"v3.1.1"}
+{"name":"makefile-markdown-lint","key":"docker.io/davidanson/markdownlint-cli2","version":"v0.25.0"}
